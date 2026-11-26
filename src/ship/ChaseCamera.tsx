@@ -137,7 +137,7 @@ export function ChaseCamera() {
       // Slow orbit that climbs from level to a high, near top-down view.
       const ang = 0.7 + c.t * 0.1
       const elev = g.reducedMotion ? 0.5 : 0.12 + 1.1 * ease(Math.min(1, c.t / 50))
-      const r = portrait ? 17 : 12.5
+      const r = portrait ? 8.5 : 6.25
       wantPos.set(Math.sin(ang) * Math.cos(elev), Math.sin(elev), Math.cos(ang) * Math.cos(elev))
       wantPos.multiplyScalar(r).add(ship.pos)
       wantLook.copy(ship.pos)
